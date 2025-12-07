@@ -1,0 +1,262 @@
+(venv) (base) ~/Desktop/cs6180-project/code> python train.py 
+Downloading http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz
+Using downloaded and verified file: ./data/MNIST/raw/train-images-idx3-ubyte.gz
+Extracting ./data/MNIST/raw/train-images-idx3-ubyte.gz to ./data/MNIST/raw
+
+Downloading http://yann.lecun.com/exdb/mnist/train-labels-idx1-ubyte.gz
+Using downloaded and verified file: ./data/MNIST/raw/train-labels-idx1-ubyte.gz
+Extracting ./data/MNIST/raw/train-labels-idx1-ubyte.gz to ./data/MNIST/raw
+
+Downloading http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz
+Using downloaded and verified file: ./data/MNIST/raw/t10k-images-idx3-ubyte.gz
+Extracting ./data/MNIST/raw/t10k-images-idx3-ubyte.gz to ./data/MNIST/raw
+
+Downloading http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz
+Using downloaded and verified file: ./data/MNIST/raw/t10k-labels-idx1-ubyte.gz
+Extracting ./data/MNIST/raw/t10k-labels-idx1-ubyte.gz to ./data/MNIST/raw
+
+
+=== Experiment 1: Baseline VAE (latent_dim=16, beta=1.0) ===
+[VAE] Epoch 01 | Loss: 177.7660 | Recon: 169.6422 | KL: 8.1238
+[VAE] Epoch 02 | Loss: 129.0046 | Recon: 113.9452 | KL: 15.0593
+[VAE] Epoch 03 | Loss: 117.9665 | Recon: 101.1109 | KL: 16.8556
+[VAE] Epoch 04 | Loss: 112.6908 | Recon: 94.8696 | KL: 17.8213
+[VAE] Epoch 05 | Loss: 109.9654 | Recon: 91.6808 | KL: 18.2846
+[VAE] Epoch 06 | Loss: 108.1528 | Recon: 89.5615 | KL: 18.5913
+[VAE] Epoch 07 | Loss: 106.8804 | Recon: 88.0942 | KL: 18.7862
+[VAE] Epoch 08 | Loss: 105.8554 | Recon: 86.8975 | KL: 18.9579
+[VAE] Epoch 09 | Loss: 104.9950 | Recon: 85.9481 | KL: 19.0468
+[VAE] Epoch 10 | Loss: 104.2705 | Recon: 85.1117 | KL: 19.1588
+[VAE] Epoch 11 | Loss: 103.6615 | Recon: 84.4304 | KL: 19.2312
+[VAE] Epoch 12 | Loss: 103.1837 | Recon: 83.8588 | KL: 19.3250
+[VAE] Epoch 13 | Loss: 102.6950 | Recon: 83.3026 | KL: 19.3924
+[VAE] Epoch 14 | Loss: 102.2972 | Recon: 82.8251 | KL: 19.4720
+[VAE] Epoch 15 | Loss: 101.9243 | Recon: 82.4230 | KL: 19.5013
+[VAE] Epoch 16 | Loss: 101.6213 | Recon: 82.0337 | KL: 19.5876
+[VAE] Epoch 17 | Loss: 101.2923 | Recon: 81.6686 | KL: 19.6236
+[VAE] Epoch 18 | Loss: 100.9741 | Recon: 81.3057 | KL: 19.6683
+[VAE] Epoch 19 | Loss: 100.6966 | Recon: 80.9325 | KL: 19.7641
+[VAE] Epoch 20 | Loss: 100.3897 | Recon: 80.5119 | KL: 19.8778
+[VAE Eval] AUC Recon: 0.6269 | AUC ELBO: 0.6038 | AUC Prior: 0.3034
+
+=== Experiment 2: Latent Dimension Sweep ===
+
+--- latent_dim=2 ---
+[VAE] Epoch 01 | Loss: 184.5437 | Recon: 180.3643 | KL: 4.1795
+[VAE] Epoch 02 | Loss: 161.8899 | Recon: 156.5507 | KL: 5.3391
+[VAE] Epoch 03 | Loss: 155.4377 | Recon: 149.6272 | KL: 5.8105
+[VAE] Epoch 04 | Loss: 151.4300 | Recon: 145.3560 | KL: 6.0740
+[VAE] Epoch 05 | Loss: 148.8155 | Recon: 142.6119 | KL: 6.2036
+[VAE] Epoch 06 | Loss: 147.2710 | Recon: 140.9581 | KL: 6.3129
+[VAE] Epoch 07 | Loss: 145.7989 | Recon: 139.4169 | KL: 6.3820
+[VAE] Epoch 08 | Loss: 144.6224 | Recon: 138.2032 | KL: 6.4192
+[VAE] Epoch 09 | Loss: 143.8919 | Recon: 137.4134 | KL: 6.4785
+[VAE] Epoch 10 | Loss: 143.2937 | Recon: 136.7910 | KL: 6.5027
+[VAE] Epoch 11 | Loss: 142.4849 | Recon: 135.9076 | KL: 6.5773
+[VAE] Epoch 12 | Loss: 141.8521 | Recon: 135.2347 | KL: 6.6174
+[VAE] Epoch 13 | Loss: 141.3315 | Recon: 134.6718 | KL: 6.6597
+[VAE] Epoch 14 | Loss: 140.7267 | Recon: 134.0475 | KL: 6.6792
+[VAE] Epoch 15 | Loss: 140.4099 | Recon: 133.7061 | KL: 6.7037
+[VAE] Epoch 16 | Loss: 140.0889 | Recon: 133.3414 | KL: 6.7475
+[VAE] Epoch 17 | Loss: 139.7085 | Recon: 132.9280 | KL: 6.7805
+[VAE] Epoch 18 | Loss: 139.1857 | Recon: 132.3848 | KL: 6.8009
+[VAE] Epoch 19 | Loss: 139.0032 | Recon: 132.1785 | KL: 6.8247
+[VAE] Epoch 20 | Loss: 138.7330 | Recon: 131.9069 | KL: 6.8261
+[VAE Eval] AUC Recon: 0.6227 | AUC ELBO: 0.6184 | AUC Prior: 0.4669
+
+--- latent_dim=4 ---
+[VAE] Epoch 01 | Loss: 177.2149 | Recon: 171.2826 | KL: 5.9322
+[VAE] Epoch 02 | Loss: 139.9474 | Recon: 130.8829 | KL: 9.0645
+[VAE] Epoch 03 | Loss: 134.4789 | Recon: 125.0665 | KL: 9.4124
+[VAE] Epoch 04 | Loss: 131.5878 | Recon: 121.9867 | KL: 9.6011
+[VAE] Epoch 05 | Loss: 129.6687 | Recon: 119.9073 | KL: 9.7615
+[VAE] Epoch 06 | Loss: 128.1705 | Recon: 118.2908 | KL: 9.8797
+[VAE] Epoch 07 | Loss: 126.9446 | Recon: 116.9244 | KL: 10.0202
+[VAE] Epoch 08 | Loss: 125.8961 | Recon: 115.8011 | KL: 10.0950
+[VAE] Epoch 09 | Loss: 125.0355 | Recon: 114.8660 | KL: 10.1695
+[VAE] Epoch 10 | Loss: 124.2332 | Recon: 113.9957 | KL: 10.2376
+[VAE] Epoch 11 | Loss: 123.4723 | Recon: 113.1747 | KL: 10.2976
+[VAE] Epoch 12 | Loss: 122.9337 | Recon: 112.5643 | KL: 10.3694
+[VAE] Epoch 13 | Loss: 122.3579 | Recon: 111.9311 | KL: 10.4268
+[VAE] Epoch 14 | Loss: 121.8666 | Recon: 111.4082 | KL: 10.4584
+[VAE] Epoch 15 | Loss: 121.3640 | Recon: 110.8475 | KL: 10.5165
+[VAE] Epoch 16 | Loss: 120.9752 | Recon: 110.4249 | KL: 10.5503
+[VAE] Epoch 17 | Loss: 120.6022 | Recon: 110.0297 | KL: 10.5726
+[VAE] Epoch 18 | Loss: 120.3068 | Recon: 109.6984 | KL: 10.6083
+[VAE] Epoch 19 | Loss: 119.9634 | Recon: 109.3091 | KL: 10.6544
+[VAE] Epoch 20 | Loss: 119.6450 | Recon: 108.9650 | KL: 10.6801
+[VAE Eval] AUC Recon: 0.7126 | AUC ELBO: 0.7064 | AUC Prior: 0.3560
+
+--- latent_dim=16 ---
+[VAE] Epoch 01 | Loss: 179.3533 | Recon: 171.7772 | KL: 7.5761
+[VAE] Epoch 02 | Loss: 129.1167 | Recon: 114.7988 | KL: 14.3179
+[VAE] Epoch 03 | Loss: 118.4459 | Recon: 102.1843 | KL: 16.2615
+[VAE] Epoch 04 | Loss: 113.3846 | Recon: 96.1296 | KL: 17.2550
+[VAE] Epoch 05 | Loss: 110.4787 | Recon: 92.4253 | KL: 18.0534
+[VAE] Epoch 06 | Loss: 108.4698 | Recon: 90.0552 | KL: 18.4146
+[VAE] Epoch 07 | Loss: 107.0164 | Recon: 88.3749 | KL: 18.6415
+[VAE] Epoch 08 | Loss: 105.9871 | Recon: 87.1573 | KL: 18.8298
+[VAE] Epoch 09 | Loss: 105.0676 | Recon: 86.1066 | KL: 18.9610
+[VAE] Epoch 10 | Loss: 104.3307 | Recon: 85.2765 | KL: 19.0542
+[VAE] Epoch 11 | Loss: 103.7532 | Recon: 84.5767 | KL: 19.1765
+[VAE] Epoch 12 | Loss: 103.2107 | Recon: 83.9450 | KL: 19.2657
+[VAE] Epoch 13 | Loss: 102.7149 | Recon: 83.4111 | KL: 19.3038
+[VAE] Epoch 14 | Loss: 102.3765 | Recon: 82.9906 | KL: 19.3860
+[VAE] Epoch 15 | Loss: 101.8949 | Recon: 82.4531 | KL: 19.4418
+[VAE] Epoch 16 | Loss: 101.5967 | Recon: 82.1150 | KL: 19.4818
+[VAE] Epoch 17 | Loss: 101.3417 | Recon: 81.8010 | KL: 19.5407
+[VAE] Epoch 18 | Loss: 101.0133 | Recon: 81.4388 | KL: 19.5745
+[VAE] Epoch 19 | Loss: 100.7946 | Recon: 81.1735 | KL: 19.6211
+[VAE] Epoch 20 | Loss: 100.5678 | Recon: 80.9175 | KL: 19.6503
+[VAE Eval] AUC Recon: 0.6000 | AUC ELBO: 0.5766 | AUC Prior: 0.3472
+
+--- latent_dim=32 ---
+[VAE] Epoch 01 | Loss: 184.9147 | Recon: 177.8022 | KL: 7.1124
+[VAE] Epoch 02 | Loss: 133.7609 | Recon: 119.4498 | KL: 14.3111
+[VAE] Epoch 03 | Loss: 120.7489 | Recon: 104.1587 | KL: 16.5902
+[VAE] Epoch 04 | Loss: 114.8903 | Recon: 97.2866 | KL: 17.6037
+[VAE] Epoch 05 | Loss: 111.4580 | Recon: 93.1316 | KL: 18.3265
+[VAE] Epoch 06 | Loss: 108.9946 | Recon: 90.1838 | KL: 18.8108
+[VAE] Epoch 07 | Loss: 107.3278 | Recon: 88.1641 | KL: 19.1636
+[VAE] Epoch 08 | Loss: 106.0239 | Recon: 86.6506 | KL: 19.3733
+[VAE] Epoch 09 | Loss: 105.0574 | Recon: 85.5299 | KL: 19.5274
+[VAE] Epoch 10 | Loss: 104.2479 | Recon: 84.5805 | KL: 19.6675
+[VAE] Epoch 11 | Loss: 103.6001 | Recon: 83.8359 | KL: 19.7642
+[VAE] Epoch 12 | Loss: 103.0813 | Recon: 83.1975 | KL: 19.8838
+[VAE] Epoch 13 | Loss: 102.5646 | Recon: 82.6562 | KL: 19.9084
+[VAE] Epoch 14 | Loss: 102.2101 | Recon: 82.2074 | KL: 20.0027
+[VAE] Epoch 15 | Loss: 101.8213 | Recon: 81.7415 | KL: 20.0799
+[VAE] Epoch 16 | Loss: 101.4178 | Recon: 81.3068 | KL: 20.1110
+[VAE] Epoch 17 | Loss: 101.1716 | Recon: 81.0172 | KL: 20.1545
+[VAE] Epoch 18 | Loss: 100.8246 | Recon: 80.6455 | KL: 20.1791
+[VAE] Epoch 19 | Loss: 100.5392 | Recon: 80.3080 | KL: 20.2312
+[VAE] Epoch 20 | Loss: 100.3796 | Recon: 80.1233 | KL: 20.2563
+[VAE Eval] AUC Recon: 0.6053 | AUC ELBO: 0.5764 | AUC Prior: 0.3880
+
+=== Experiment 3: Beta-VAE Sweep ===
+
+--- beta=0.5 ---
+[VAE] Epoch 01 | Loss: 171.2895 | Recon: 165.1060 | KL: 12.3671
+[VAE] Epoch 02 | Loss: 116.2411 | Recon: 104.7653 | KL: 22.9516
+[VAE] Epoch 03 | Loss: 103.8956 | Recon: 91.0444 | KL: 25.7025
+[VAE] Epoch 04 | Loss: 98.4386 | Recon: 84.9715 | KL: 26.9343
+[VAE] Epoch 05 | Loss: 95.6779 | Recon: 81.9443 | KL: 27.4671
+[VAE] Epoch 06 | Loss: 93.8858 | Recon: 80.0163 | KL: 27.7391
+[VAE] Epoch 07 | Loss: 92.6134 | Recon: 78.6278 | KL: 27.9713
+[VAE] Epoch 08 | Loss: 91.6145 | Recon: 77.5615 | KL: 28.1060
+[VAE] Epoch 09 | Loss: 90.8517 | Recon: 76.7444 | KL: 28.2145
+[VAE] Epoch 10 | Loss: 90.2262 | Recon: 76.0506 | KL: 28.3513
+[VAE] Epoch 11 | Loss: 89.6638 | Recon: 75.4590 | KL: 28.4097
+[VAE] Epoch 12 | Loss: 89.0805 | Recon: 74.8479 | KL: 28.4654
+[VAE] Epoch 13 | Loss: 88.7280 | Recon: 74.4639 | KL: 28.5282
+[VAE] Epoch 14 | Loss: 88.3085 | Recon: 74.0280 | KL: 28.5610
+[VAE] Epoch 15 | Loss: 87.9898 | Recon: 73.6782 | KL: 28.6232
+[VAE] Epoch 16 | Loss: 87.6648 | Recon: 73.3517 | KL: 28.6262
+[VAE] Epoch 17 | Loss: 87.4140 | Recon: 73.0761 | KL: 28.6758
+[VAE] Epoch 18 | Loss: 87.1719 | Recon: 72.8356 | KL: 28.6725
+[VAE] Epoch 19 | Loss: 86.9117 | Recon: 72.5408 | KL: 28.7418
+[VAE] Epoch 20 | Loss: 86.6904 | Recon: 72.3297 | KL: 28.7213
+[VAE Eval] AUC Recon: 0.5549 | AUC ELBO: 0.5457 | AUC Prior: 0.4514
+
+--- beta=1.0 ---
+[VAE] Epoch 01 | Loss: 179.1456 | Recon: 171.4253 | KL: 7.7204
+[VAE] Epoch 02 | Loss: 128.8435 | Recon: 114.8938 | KL: 13.9497
+[VAE] Epoch 03 | Loss: 120.0306 | Recon: 104.9521 | KL: 15.0785
+[VAE] Epoch 04 | Loss: 115.2586 | Recon: 99.0098 | KL: 16.2488
+[VAE] Epoch 05 | Loss: 111.9118 | Recon: 94.8192 | KL: 17.0926
+[VAE] Epoch 06 | Loss: 109.6271 | Recon: 91.9532 | KL: 17.6738
+[VAE] Epoch 07 | Loss: 107.7859 | Recon: 89.5905 | KL: 18.1954
+[VAE] Epoch 08 | Loss: 106.4511 | Recon: 87.9726 | KL: 18.4785
+[VAE] Epoch 09 | Loss: 105.4254 | Recon: 86.7480 | KL: 18.6774
+[VAE] Epoch 10 | Loss: 104.6667 | Recon: 85.8369 | KL: 18.8299
+[VAE] Epoch 11 | Loss: 103.9649 | Recon: 85.0153 | KL: 18.9496
+[VAE] Epoch 12 | Loss: 103.4161 | Recon: 84.3627 | KL: 19.0535
+[VAE] Epoch 13 | Loss: 102.9475 | Recon: 83.8066 | KL: 19.1409
+[VAE] Epoch 14 | Loss: 102.4696 | Recon: 83.2694 | KL: 19.2002
+[VAE] Epoch 15 | Loss: 102.1106 | Recon: 82.8598 | KL: 19.2508
+[VAE] Epoch 16 | Loss: 101.7576 | Recon: 82.4132 | KL: 19.3445
+[VAE] Epoch 17 | Loss: 101.4603 | Recon: 82.0954 | KL: 19.3649
+[VAE] Epoch 18 | Loss: 101.2129 | Recon: 81.8029 | KL: 19.4100
+[VAE] Epoch 19 | Loss: 100.9300 | Recon: 81.4921 | KL: 19.4379
+[VAE] Epoch 20 | Loss: 100.6730 | Recon: 81.1645 | KL: 19.5084
+[VAE Eval] AUC Recon: 0.5873 | AUC ELBO: 0.5764 | AUC Prior: 0.3572
+
+--- beta=2.0 ---
+[VAE] Epoch 01 | Loss: 189.6349 | Recon: 181.2058 | KL: 4.2145
+[VAE] Epoch 02 | Loss: 145.1570 | Recon: 126.1897 | KL: 9.4836
+[VAE] Epoch 03 | Loss: 134.8402 | Recon: 112.7374 | KL: 11.0514
+[VAE] Epoch 04 | Loss: 130.5914 | Recon: 107.1882 | KL: 11.7016
+[VAE] Epoch 05 | Loss: 128.2231 | Recon: 103.8187 | KL: 12.2022
+[VAE] Epoch 06 | Loss: 126.5453 | Recon: 101.5884 | KL: 12.4784
+[VAE] Epoch 07 | Loss: 125.2028 | Recon: 99.7209 | KL: 12.7410
+[VAE] Epoch 08 | Loss: 123.9887 | Recon: 97.9829 | KL: 13.0029
+[VAE] Epoch 09 | Loss: 123.0543 | Recon: 96.6054 | KL: 13.2244
+[VAE] Epoch 10 | Loss: 122.1780 | Recon: 95.3857 | KL: 13.3961
+[VAE] Epoch 11 | Loss: 121.6450 | Recon: 94.5718 | KL: 13.5366
+[VAE] Epoch 12 | Loss: 121.0271 | Recon: 93.6876 | KL: 13.6697
+[VAE] Epoch 13 | Loss: 120.5615 | Recon: 93.0504 | KL: 13.7556
+[VAE] Epoch 14 | Loss: 120.1208 | Recon: 92.4338 | KL: 13.8435
+[VAE] Epoch 15 | Loss: 119.7841 | Recon: 92.0111 | KL: 13.8865
+[VAE] Epoch 16 | Loss: 119.4155 | Recon: 91.5010 | KL: 13.9573
+[VAE] Epoch 17 | Loss: 119.1227 | Recon: 91.1412 | KL: 13.9908
+[VAE] Epoch 18 | Loss: 118.7600 | Recon: 90.6887 | KL: 14.0357
+[VAE] Epoch 19 | Loss: 118.5317 | Recon: 90.3895 | KL: 14.0711
+[VAE] Epoch 20 | Loss: 118.3320 | Recon: 90.0570 | KL: 14.1375
+[VAE Eval] AUC Recon: 0.6444 | AUC ELBO: 0.6115 | AUC Prior: 0.3158
+
+--- beta=4.0 ---
+[VAE] Epoch 01 | Loss: 199.2732 | Recon: 190.3560 | KL: 2.2293
+[VAE] Epoch 02 | Loss: 164.9388 | Recon: 141.9407 | KL: 5.7495
+[VAE] Epoch 03 | Loss: 156.9705 | Recon: 130.0270 | KL: 6.7359
+[VAE] Epoch 04 | Loss: 153.7878 | Recon: 125.1711 | KL: 7.1542
+[VAE] Epoch 05 | Loss: 151.8183 | Recon: 122.1443 | KL: 7.4185
+[VAE] Epoch 06 | Loss: 150.3853 | Recon: 119.9425 | KL: 7.6107
+[VAE] Epoch 07 | Loss: 149.3797 | Recon: 118.3084 | KL: 7.7678
+[VAE] Epoch 08 | Loss: 148.4019 | Recon: 116.7449 | KL: 7.9143
+[VAE] Epoch 09 | Loss: 147.6461 | Recon: 115.4005 | KL: 8.0614
+[VAE] Epoch 10 | Loss: 146.9096 | Recon: 114.1803 | KL: 8.1823
+[VAE] Epoch 11 | Loss: 146.4024 | Recon: 113.3594 | KL: 8.2607
+[VAE] Epoch 12 | Loss: 145.8581 | Recon: 112.5252 | KL: 8.3332
+[VAE] Epoch 13 | Loss: 145.3992 | Recon: 111.7836 | KL: 8.4039
+[VAE] Epoch 14 | Loss: 145.1067 | Recon: 111.2085 | KL: 8.4745
+[VAE] Epoch 15 | Loss: 144.6288 | Recon: 110.6555 | KL: 8.4933
+[VAE] Epoch 16 | Loss: 144.4157 | Recon: 110.2184 | KL: 8.5493
+[VAE] Epoch 17 | Loss: 144.0250 | Recon: 109.6646 | KL: 8.5901
+[VAE] Epoch 18 | Loss: 143.7909 | Recon: 109.2831 | KL: 8.6269
+[VAE] Epoch 19 | Loss: 143.6562 | Recon: 108.9092 | KL: 8.6868
+[VAE] Epoch 20 | Loss: 143.4780 | Recon: 108.6336 | KL: 8.7111
+[VAE Eval] AUC Recon: 0.6242 | AUC ELBO: 0.5910 | AUC Prior: 0.4066
+
+=== Experiment 4: AE and PCA Baselines ===
+
+--- Autoencoder Baseline ---
+[AE ] Epoch 01 | Recon Loss: 130.2461
+[AE ] Epoch 02 | Recon Loss: 86.0747
+[AE ] Epoch 03 | Recon Loss: 81.0620
+[AE ] Epoch 04 | Recon Loss: 78.3701
+[AE ] Epoch 05 | Recon Loss: 76.5414
+[AE ] Epoch 06 | Recon Loss: 75.1845
+[AE ] Epoch 07 | Recon Loss: 74.1567
+[AE ] Epoch 08 | Recon Loss: 73.3376
+[AE ] Epoch 09 | Recon Loss: 72.6518
+[AE ] Epoch 10 | Recon Loss: 72.0799
+[AE ] Epoch 11 | Recon Loss: 71.5752
+[AE ] Epoch 12 | Recon Loss: 71.1542
+[AE ] Epoch 13 | Recon Loss: 70.7830
+[AE ] Epoch 14 | Recon Loss: 70.4513
+[AE ] Epoch 15 | Recon Loss: 70.1420
+[AE ] Epoch 16 | Recon Loss: 69.8785
+[AE ] Epoch 17 | Recon Loss: 69.6534
+[AE ] Epoch 18 | Recon Loss: 69.4215
+[AE ] Epoch 19 | Recon Loss: 69.2186
+[AE ] Epoch 20 | Recon Loss: 69.0152
+[AE  Eval] AUC Recon: 0.5402
+
+--- PCA Baseline ---
+[PCA Eval] AUC Recon: 0.4837
+
+=== Summary ===
+Experiment 1 (baseline): {'auc_recon': 0.6268640626090246, 'auc_elbo': 0.6037869165278041, 'auc_prior': 0.3034412564750633}
+Experiment 2 (latent dims): {2: {'auc_recon': 0.6226506762240712, 'auc_elbo': 0.6184474861382689, 'auc_prior': 0.466880270866616}, 4: {'auc_recon': 0.7125921208070751, 'auc_elbo': 0.7064053371728738, 'auc_prior': 0.35600439113268095}, 16: {'auc_recon': 0.5999574621422437, 'auc_elbo': 0.5765864973000752, 'auc_prior': 0.3472120397018536}, 32: {'auc_recon': 0.6052859378484309, 'auc_elbo': 0.5763559507089956, 'auc_prior': 0.38795849037011904}}
+Experiment 3 (betas): {0.5: {'auc_recon': 0.554895551867251, 'auc_elbo': 0.5457398263807249, 'auc_prior': 0.4514085718798856}, 1.0: {'auc_recon': 0.5872886982346293, 'auc_elbo': 0.576372319902768, 'auc_prior': 0.35723081301762066}, 2.0: {'auc_recon': 0.644424349467847, 'auc_elbo': 0.61149162597241, 'auc_prior': 0.3157950374115995}, 4.0: {'auc_recon': 0.624172349863353, 'auc_elbo': 0.5909638302546573, 'auc_prior': 0.4066377797244442}}
+Experiment 4 (baselines): {'ae_auc': 0.5402429739507153, 'pca_auc': 0.48366492249324533}
